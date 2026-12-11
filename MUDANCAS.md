@@ -1,28 +1,39 @@
-# MR Saizen — o que mudou na v47
+# MR Saizen — o que mudou na v50
 
-## Menu inferior "no meio da tela"
-No iPhone, ao tocar num campo (KG/REPS), o teclado abre e elementos fixos
-(como o menu) sobem junto. Às vezes ficam presos no meio da tela depois que o
-teclado fecha. Agora o menu some enquanto você digita e volta no lugar certo
-ao fechar o teclado.
+## Observações embaixo das work sets
+- Bloco "Observações" logo abaixo das work sets.
+- Mostra só a nota mais recente ("Última"). O botão "Ver histórico completo"
+  abre todas as anteriores; "Ocultar histórico" fecha.
+- O histórico sempre começa fechado ao abrir um exercício.
+- Logo abaixo fica o campo "Hoje" para escrever a observação do dia.
 
-## Visual mais limpo
-- Início: o card "Hoje" fica no topo, com um único botão (Começar / Continuar /
-  Revisar) e os treinos pendentes logo abaixo. Seletor de semanas só com os
-  números (ponto rosa = semana atual). A lista da semana virou linhas
-  tocáveis com status (Feito, Hoje, Pendente). Saíram os botões
-  "Semana anterior / Próxima semana" (repetiam o seletor) e o botão duplicado
-  "Ver treino completo".
-- Visão geral: barra de progresso (x/8), e o botão leva direto ao primeiro
-  exercício ainda não feito.
-- Treino: barra superior compacta (lista · treino · Sair) com progresso.
-  Cada set virou uma linha [KG] [REPS] [✓] — o "✓" substitui os grandes
-  botões rosa "Registrar". Aquecimento e feeder ficam juntos num card só.
-  O método aparece uma vez só.
-- Histórico: abas dos treinos em uma linha; cada exercício mostra o gráfico e
-  a última sessão. A tabela semana a semana abre com "Ver semana a semana".
-  Variação de carga como "+2,5 kg" (as setas ficaram só para Manter/Subir).
-- Versão do app foi para o rodapé das Configurações.
+---
+
+# v49
+
+## Observações (notas)
+Por que as notas mais recentes "sumiam":
+- A nota ficava presa ao treino + posição do exercício. Vários exercícios
+  aparecem em dois treinos (ex.: Elevação Lateral no Upper 1 e no Upper 2).
+  Uma nota escrita no Upper 2 não aparecia no Upper 1, e o app mostrava uma
+  nota mais antiga no lugar dela.
+- Só aparecia a última nota, e ela ficava lá embaixo, depois dos sets.
+
+Agora:
+- As notas são por exercício, valendo para qualquer treino. A mais recente
+  aparece no bloco Observações do exercício, com data, semana e o treino de onde veio.
+- "Ver notas anteriores" mostra as mais antigas.
+- "Observação de hoje" mostra "✓ salva" quando gravou.
+- A nota é gravada a cada tecla, ao sair do campo, com ditado por voz e
+  autocorreção, ao trocar de tela, ao avançar de exercício e ao sair do app.
+- Apagar todo o texto apaga a nota.
+- O Histórico (Ver semana a semana) mostra a nota de cada semana.
+- Se o app estiver aberto em duas janelas/abas, uma janela antiga não apaga
+  mais as notas e os sets gravados pela outra.
+- Proteção extra: se o app não conseguir ler os dados, ele não grava nada
+  por cima deles.
+
+Todas as notas antigas continuam salvas e passam a aparecer nesse formato.
 
 ## Não mudou
-Periodização, cálculos, marcações Manter/Subir, histórico e dados salvos.
+Periodização, layout, histórico, marcações Manter/Subir e dados salvos.
